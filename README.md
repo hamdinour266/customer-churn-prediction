@@ -13,8 +13,13 @@ A Machine Learning web application built with **Streamlit** to predict customer 
 
 ## 📁 Project Structure
 
+## 📁 Project Structure
+
 ```text
 customer-churn-prediction/
+├── notebooks/
+│   ├── customer.csv
+│   └── notebookschurn_analysis.ipynb
 ├── screenshots/
 │   ├── interface.png
 │   ├── monthly_charges.png
