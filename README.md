@@ -13,8 +13,6 @@ A Machine Learning web application built with **Streamlit** to predict customer 
 
 ## 📁 Project Structure
 
-## 📁 Project Structure
-
 ```text
 customer-churn-prediction/
 ├── notebooks/
@@ -50,21 +48,28 @@ Clone the repository and navigate into the project folder:
 git clone [https://github.com/hamdinour266/customer-churn-prediction.git](https://github.com/hamdinour266/customer-churn-prediction.git)
 cd customer-churn-prediction
 ```
--1 **Install dependencies:**
+1. **Install dependencies:**
 
 ```bash
 pip install -r requirements.txt
 ```
--2 **Run the Streamlit app:**
+2. **Run the Streamlit app:**
 ```bash
 streamlit run src/app.py
 ```
-
 ## 📸 Screenshots
-*Application Interface*
-*Prediction Result*
-*Tenure vs Churn*
-*Monthly Charges Distribution*
+
+### Application Interface
+![Application Interface](screenshots/interface.png)
+
+### Prediction Result
+![Prediction Result](screenshots/prediction_result.png)
+
+### Tenure vs Churn
+![Tenure vs Churn](screenshots/tenure_vs_churn.png)
+
+### Monthly Charges Distribution
+![Monthly Charges Distribution](screenshots/monthly_charges.png)
 
 ## 📈 Model Performance
 Both Logistic Regression and Random Forest models were trained using *tenure* and *MonthlyCharges* as input features (saved with *scikit-learn==1.8.0*). Users can compare their predictions directly inside the web app.
